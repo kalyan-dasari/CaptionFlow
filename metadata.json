@@ -1,0 +1,6 @@
+{
+  "name": "CaptionFlow",
+  "description": "Fast Instagram caption video creator for Reels and Shorts with trending presets and Indian language support",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
